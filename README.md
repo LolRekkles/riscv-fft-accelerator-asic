@@ -2,7 +2,7 @@
 
 A PicoRV32-based system-on-chip with a custom radix-2 FFT hardware accelerator,
 taken through the full digital ASIC flow: RTL, synthesis, place and route, and
-gate-level sign-off simulation on a 32 nm educational library. The firmware
+gate-level sign-off simulation on the Cadence GPDK045 (45 nm) library. The firmware
 uses the accelerator to turn an audio signal into the frequency domain, and a
 Python script rebuilds the audio from that output to check it end to end.
 
@@ -56,9 +56,9 @@ Reports: [`synth/reports/`](synth/reports), [`pnr/finalReports/`](pnr/finalRepor
 ## Not included
 
 The scripts expect the university's EDA server environment (`setup.sh`). The
-**Synopsys SAED32 standard-cell and SRAM libraries are licensed and are not in
-this repo**, so neither is anything generated from them (GDS layout, gate-level
-netlists, SDF files). Simulation waveforms and tool logs were also left out to
+**Cadence GPDK045 standard cells and Synopsys SAED32 SRAM macros are licensed
+and are not in this repo**, so neither is anything generated from them (GDS
+layout, gate-level netlists, SDF files). Simulation waveforms and tool logs were also left out to
 keep the repo small.
 
 ## Credits
