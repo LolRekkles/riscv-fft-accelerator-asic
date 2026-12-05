@@ -1,6 +1,6 @@
-# RISC-V SoC with FFT Accelerator: RTL to GDS
+# Energy-Efficient FFT Accelerator on PicoSoC: RTL to GDS
 
-A PicoRV32-based system-on-chip with a custom radix-2 FFT hardware accelerator,
+A PicoRV32-based system-on-chip with a custom low-energy radix-2 FFT accelerator,
 taken through the full digital ASIC flow: RTL, synthesis, place and route, and
 gate-level sign-off simulation on the Cadence GPDK045 (45 nm) library. The firmware
 uses the accelerator to turn an audio signal into the frequency domain, and a
@@ -26,6 +26,7 @@ Final design project for TU Delft ET4351.
 
 | Metric | Value |
 |---|---|
+| Energy per 32-point FFT chunk | ~20.1 nJ (target 24.6 nJ) |
 | Standard-cell instances | 47,608 |
 | Cell area | 180,243 µm² |
 | Setup timing | Met, WNS +43.4 ns, 0 violating paths |
