@@ -1,0 +1,1187 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 21.11-s130_1 (64bit) 08/19/2021 16:59 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Apr-10 16:39:35 (2026-Apr-10 14:39:35 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: et4351
+*
+*	Liberty Libraries used: 
+*	        analysis_view_power: /data/Cadence/gpdk045_v60/gsclib045_svt_v4.7/gsclib045/timing/fast_vdd1v2_basicCells.lib
+*	        analysis_view_power: /data/Cadence/gpdk045_v60/Synopsys_sram/saed32sram_tt1p05v125c.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:       1.32 
+*
+*       Power View : analysis_view_power
+*
+*       User-Defined Activity : N.A.
+*
+*	Switching Activity File used: 
+*	        ../sim_struct/vcd/et4351.struct.vcd
+*                    Vcd Window used(Start Time, Stop Time):   
+*                     Vcd Scale Factor: 1 
+* *                    Design annotation coverage: 0/50546 = 0% 
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: N.A.
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile finalReports/report_power.rpt -hierarchy all
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.27162774 	   65.0244%
+Total Switching Power:       0.12833863 	   30.7227%
+Total Leakage Power:         0.01776562 	    4.2529%
+Total Power:                 0.41773199 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.1721   0.0006864    0.005147      0.1779       42.59 
+Macro                                  0   9.059e-06           0   9.059e-06    0.002169 
+IO                                     0           0   2.358e-05   2.358e-05    0.005645 
+Combinational                    0.04258     0.07035     0.01211       0.125       29.93 
+Clock (Combinational)            0.02436     0.05471   0.0001085     0.07918       18.95 
+Clock (Sequential)               0.03262    0.002578   0.0003726     0.03557       8.515 
+-----------------------------------------------------------------------------------------
+Total                             0.2716      0.1283     0.01777      0.4177         100 
+-----------------------------------------------------------------------------------------
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+clk                              0.05698     0.05729   0.0004812      0.1147       27.47 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)     0.05698     0.05729   0.0004812      0.1147       27.47 
+-----------------------------------------------------------------------------------------
+Clock: clk
+Clock Period: 0.100000 usec 
+Clock Toggle Rate:    23.9682 Mhz 
+Clock Static Probability:  0.4997
+
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.32     0.2716      0.1283     0.01777      0.4177         100 
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.27162774 	   65.0244%
+Total Switching Power:       0.12833863 	   30.7227%
+Total Leakage Power:         0.01776562 	    4.2529%
+Total Power:                 0.41773199 
+-----------------------------------------------------------------------------------------
+
+
+Hierarchy                       Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+soc                               0.1451     0.04372    0.007789      0.1966       47.06  
+accel                             0.1233     0.07818    0.009931      0.2114       50.61  
+flash_bufs_0_                  1.511e-06   8.009e-06   2.916e-06   1.244e-05    0.002977  
+flash_bufs_1_                          0   8.945e-05   4.197e-06   9.365e-05     0.02242  
+flash_bufs_2_                          0           0   4.197e-06   4.197e-06    0.001005  
+flash_bufs_3_                          0           0    3.68e-06    3.68e-06   0.0008809  
+soc/memory                     3.761e-06   1.462e-05   6.956e-06   2.533e-05    0.006065  
+accel/fft                        0.04291     0.03584    0.003614     0.08237       19.72  
+accel/mem_im                     0.03563     0.01313    0.002972     0.05174       12.39  
+accel/mem_re                      0.0403     0.01864    0.003032     0.06198       14.84  
+soc/cpu                            0.118     0.03204     0.00676      0.1568       37.54  
+soc/spimemio                     0.01354    0.003592    0.000501     0.01764       4.222  
+soc/simpleuart                  0.009975   0.0005173   0.0003775     0.01087       2.602  
+accel/RC_CG_HIER_INST0         0.0001151   1.557e-06   1.227e-06   0.0001179     0.02822  
+accel/RC_CG_HIER_INST1         5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST2         5.638e-05   1.621e-07   7.186e-07   5.726e-05     0.01371  
+accel/RC_CG_HIER_INST3         5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST4         5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST5         5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST6         5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST7         5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST8         5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST9         5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST10        5.638e-05    1.37e-07   7.186e-07   5.724e-05      0.0137  
+accel/RC_CG_HIER_INST11        5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST12        5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST13        5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/RC_CG_HIER_INST14        5.618e-05           0   7.186e-07    5.69e-05     0.01362  
+accel/RC_CG_HIER_INST15        5.638e-05   1.613e-07   7.186e-07   5.726e-05     0.01371  
+accel/RC_CG_HIER_INST16        5.638e-05   1.191e-07   7.186e-07   5.722e-05      0.0137  
+soc/spimemio/xfer               0.005186    0.001769   0.0001447      0.0071         1.7  
+accel/fft/RC_CG_HIER_INST18
+                               0.0003071   0.0003918   2.177e-06   0.0007011      0.1678  
+accel/fft/RC_CG_HIER_INST21
+                               0.0004662   0.0004987   2.733e-06   0.0009676      0.2316  
+soc/cpu/genblk1.pcpi_mul         0.01172   7.428e-06   0.0006455     0.01238       2.963  
+soc/cpu/genblk2.pcpi_div        0.009306   6.916e-06   0.0006384    0.009951       2.382  
+accel/fft/RC_CG_HIER_INST17
+                               0.0001025   6.897e-05   7.236e-07   0.0001722     0.04122  
+accel/fft/RC_CG_HIER_INST19
+                               0.0004101   0.0003985   2.456e-06   0.0008111      0.1942  
+accel/fft/RC_CG_HIER_INST20
+                                0.000583   0.0005862   3.007e-06    0.001172      0.2806  
+accel/fft/RC_CG_HIER_INST22
+                               0.0001903    0.000211   1.271e-06   0.0004026     0.09637  
+accel/fft/RC_CG_HIER_INST23
+                               0.0002039    0.000236   1.276e-06   0.0004411      0.1056  
+accel/mem_im/RC_CG_HIER_INST24
+                               7.166e-05           0   8.473e-07    7.25e-05     0.01736  
+accel/mem_im/RC_CG_HIER_INST25
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST26
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST27
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST28
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST29
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST30
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST31
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST32
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST33
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST34
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST35
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST36
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST37
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST38
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST39
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST40
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST41
+                               7.172e-05           0   8.473e-07   7.257e-05     0.01737  
+accel/mem_im/RC_CG_HIER_INST42
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST43
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST44
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST45
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST46
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST47
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST48
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST49
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST50
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST51
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST52
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST53
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST54
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST55
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST56
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST57
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST58
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST59
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST60
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST61
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST62
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST63
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST64
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST65
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST66
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST67
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST68
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST69
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST70
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST71
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST72
+                               5.641e-05           0   7.186e-07   5.713e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST73
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST74
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST75
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST76
+                               7.178e-05           0   8.473e-07   7.262e-05     0.01738  
+accel/mem_im/RC_CG_HIER_INST77
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST78
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST79
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST80
+                                5.64e-05           0   7.186e-07   5.712e-05     0.01367  
+accel/mem_im/RC_CG_HIER_INST81
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST82
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST83
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST84
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST85
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST86
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST87
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST88
+                               5.642e-05           0   7.186e-07   5.714e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST89
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST90
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST91
+                               7.166e-05           0   8.473e-07    7.25e-05     0.01736  
+accel/mem_im/RC_CG_HIER_INST92
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST93
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST94
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST95
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST96
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST97
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST98
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST99
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST100
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST101
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST102
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST103
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST104
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST105
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST106
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST107
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST108
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST109
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST110
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST111
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST112
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST113
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST114
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST115
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST116
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST117
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST118
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST119
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST120
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST121
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST122
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST123
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST124
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST125
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST126
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST127
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST128
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST129
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST130
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST131
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST132
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST133
+                               5.728e-05    7.65e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST134
+                               5.728e-05   6.761e-07   7.186e-07   5.867e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST135
+                               5.722e-05   9.321e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST136
+                               5.703e-05   7.234e-07   7.186e-07   5.847e-05       0.014  
+accel/mem_im/RC_CG_HIER_INST137
+                               5.715e-05   7.627e-07   7.186e-07   5.863e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST138
+                               5.715e-05   7.617e-07   7.186e-07   5.863e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST139
+                               5.709e-05   9.852e-07   7.186e-07    5.88e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST140
+                               5.708e-05   6.557e-07   7.186e-07   5.846e-05     0.01399  
+accel/mem_im/RC_CG_HIER_INST141
+                               5.721e-05   7.988e-07   7.186e-07   5.873e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST142
+                               5.721e-05   7.404e-07   7.186e-07   5.867e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST143
+                               5.715e-05   8.911e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST144
+                               5.702e-05   7.563e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_im/RC_CG_HIER_INST145
+                               5.722e-05   7.754e-07   7.186e-07   5.871e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST146
+                               5.721e-05   8.809e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST147
+                               5.717e-05   8.922e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST148
+                               5.703e-05   7.683e-07   7.186e-07   5.852e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST149
+                               5.734e-05   7.168e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST150
+                               5.734e-05   8.138e-07   7.186e-07   5.888e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST151
+                               5.728e-05   9.324e-07   7.186e-07   5.893e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST152
+                               5.702e-05   6.945e-07   7.186e-07   5.844e-05     0.01399  
+accel/mem_im/RC_CG_HIER_INST153
+                               5.723e-05   8.412e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST154
+                               5.722e-05   7.574e-07   7.186e-07    5.87e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST155
+                               5.723e-05   6.537e-07   7.186e-07    5.86e-05     0.01403  
+accel/mem_im/RC_CG_HIER_INST156
+                               5.724e-05   8.303e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST157
+                               5.709e-05   7.783e-07   7.186e-07   5.859e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST158
+                               5.709e-05   6.398e-07   7.186e-07   5.844e-05     0.01399  
+accel/mem_im/RC_CG_HIER_INST159
+                               5.709e-05   7.535e-07   7.186e-07   5.856e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST160
+                               5.716e-05   7.906e-07   7.186e-07   5.867e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST161
+                               5.736e-05   7.931e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST162
+                               5.736e-05   7.172e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST163
+                               5.736e-05   7.002e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST164
+                               5.716e-05   8.898e-07   7.186e-07   5.877e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST165
+                               5.749e-05   7.374e-07   7.186e-07   5.894e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST166
+                               5.748e-05   6.693e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST167
+                               5.748e-05   7.392e-07   7.186e-07   5.894e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST168
+                               5.717e-05   7.161e-07   7.186e-07    5.86e-05     0.01403  
+accel/mem_im/RC_CG_HIER_INST169
+                               5.722e-05   6.999e-07   7.186e-07   5.864e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST170
+                                5.73e-05   7.536e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST171
+                               5.723e-05   7.468e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST172
+                               5.724e-05   7.739e-07   7.186e-07   5.873e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST173
+                               5.709e-05   7.744e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST174
+                               5.709e-05   7.813e-07   7.186e-07   5.859e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST175
+                               5.709e-05   6.952e-07   7.186e-07    5.85e-05       0.014  
+accel/mem_im/RC_CG_HIER_INST176
+                               5.717e-05   7.486e-07   7.186e-07   5.864e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST177
+                               5.729e-05   7.863e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST178
+                               5.737e-05   8.056e-07   7.186e-07    5.89e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST179
+                               5.729e-05   7.128e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST180
+                               5.717e-05   9.302e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST181
+                               5.729e-05   6.678e-07   7.186e-07   5.867e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST182
+                               5.736e-05   7.348e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST183
+                               5.729e-05   7.843e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST184
+                                7.27e-05   9.996e-07   8.475e-07   7.455e-05     0.01785  
+accel/mem_im/RC_CG_HIER_INST185
+                               5.729e-05   8.064e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST186
+                               5.729e-05   7.077e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST187
+                               5.729e-05   7.003e-07   7.186e-07   5.871e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST188
+                               5.725e-05   7.375e-07   7.186e-07    5.87e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST189
+                               5.709e-05   7.488e-07   7.186e-07   5.855e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST190
+                               5.717e-05   6.555e-07   7.186e-07   5.854e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST191
+                               5.708e-05   7.479e-07   7.186e-07   5.855e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST192
+                               5.717e-05   6.889e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST193
+                               5.735e-05   7.935e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST194
+                               5.744e-05   7.618e-07   7.186e-07   5.892e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST195
+                               5.735e-05    6.73e-07   7.186e-07   5.874e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST196
+                               5.717e-05   6.724e-07   7.186e-07   5.856e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST197
+                               5.722e-05   6.909e-07   7.186e-07   5.863e-05     0.01403  
+accel/mem_im/RC_CG_HIER_INST198
+                                5.73e-05   6.458e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST199
+                               5.721e-05   6.672e-07   7.186e-07    5.86e-05     0.01403  
+accel/mem_im/RC_CG_HIER_INST200
+                               5.717e-05   7.757e-07   7.186e-07   5.867e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST201
+                               5.722e-05   7.966e-07   7.186e-07   5.874e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST202
+                               5.722e-05   8.391e-07   7.186e-07   5.877e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST203
+                               5.722e-05    8.02e-07   7.186e-07   5.874e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST204
+                               5.724e-05   7.899e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST205
+                               5.709e-05   7.088e-07   7.186e-07   5.851e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST206
+                               5.707e-05   8.958e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST207
+                               5.708e-05   8.669e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST208
+                               5.718e-05   8.083e-07   7.186e-07    5.87e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST209
+                               5.735e-05   8.096e-07   7.186e-07   5.888e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST210
+                               5.735e-05   8.092e-07   7.186e-07   5.888e-05     0.01409  
+accel/mem_im/RC_CG_HIER_INST211
+                               5.735e-05   7.236e-07   7.186e-07    5.88e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST212
+                               5.717e-05   6.817e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST213
+                               5.728e-05   8.321e-07   7.186e-07   5.883e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST214
+                               5.737e-05   6.676e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST215
+                               5.728e-05   8.088e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST216
+                               5.724e-05   7.307e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST217
+                               5.723e-05   6.873e-07   7.186e-07   5.863e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST218
+                               5.722e-05   7.103e-07   7.186e-07   5.865e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST219
+                               7.284e-05   1.034e-06   8.475e-07   7.472e-05     0.01789  
+accel/mem_im/RC_CG_HIER_INST220
+                               5.724e-05   8.332e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST221
+                               5.702e-05    7.12e-07   7.186e-07   5.845e-05     0.01399  
+accel/mem_im/RC_CG_HIER_INST222
+                               5.701e-05   7.355e-07   7.186e-07   5.847e-05       0.014  
+accel/mem_im/RC_CG_HIER_INST223
+                               5.708e-05    7.22e-07   7.186e-07   5.852e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST224
+                               5.717e-05   9.277e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST225
+                               5.736e-05    7.58e-07   7.186e-07   5.883e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST226
+                               5.734e-05   8.723e-07   7.186e-07   5.893e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST227
+                               5.735e-05   7.354e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST228
+                               5.717e-05   6.503e-07   7.186e-07   5.854e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST229
+                               5.755e-05   7.696e-07   7.186e-07   5.904e-05     0.01413  
+accel/mem_im/RC_CG_HIER_INST230
+                               5.751e-05   7.032e-07   7.186e-07   5.893e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST231
+                               5.754e-05   6.645e-07   7.186e-07   5.893e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST232
+                               5.717e-05    6.94e-07   7.186e-07   5.859e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST233
+                               5.729e-05   8.125e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST234
+                               5.729e-05   7.543e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST235
+                               5.729e-05   8.805e-07   7.186e-07   5.889e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST236
+                               5.709e-05   6.821e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_im/RC_CG_HIER_INST237
+                               5.722e-05   7.803e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_im/RC_CG_HIER_INST238
+                               5.722e-05   7.517e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST239
+                               5.722e-05   7.345e-07   7.186e-07   5.867e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST240
+                               5.702e-05   7.998e-07   7.186e-07   5.854e-05     0.01401  
+accel/mem_im/RC_CG_HIER_INST241
+                               5.742e-05   7.765e-07   7.186e-07   5.892e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST242
+                               5.743e-05    7.95e-07   7.186e-07   5.894e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST243
+                               5.742e-05   7.434e-07   7.186e-07   5.888e-05      0.0141  
+accel/mem_im/RC_CG_HIER_INST244
+                               5.717e-05   7.186e-07   7.186e-07   5.861e-05     0.01403  
+accel/mem_im/RC_CG_HIER_INST245
+                               5.754e-05    6.89e-07   7.186e-07   5.895e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST246
+                               5.754e-05   6.759e-07   7.186e-07   5.894e-05     0.01411  
+accel/mem_im/RC_CG_HIER_INST247
+                               5.761e-05   7.809e-07   7.186e-07   5.911e-05     0.01415  
+accel/mem_im/RC_CG_HIER_INST248
+                               5.702e-05   6.619e-07   7.186e-07    5.84e-05     0.01398  
+accel/mem_im/RC_CG_HIER_INST249
+                               5.729e-05   7.978e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST250
+                               5.729e-05   8.085e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_im/RC_CG_HIER_INST251
+                               5.729e-05   7.842e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST252
+                               5.716e-05   7.883e-07   7.186e-07   5.867e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST253
+                               5.702e-05   9.332e-07   7.186e-07   5.867e-05     0.01405  
+accel/mem_im/RC_CG_HIER_INST254
+                               5.702e-05   9.276e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_im/RC_CG_HIER_INST255
+                               5.702e-05   7.109e-07   7.186e-07   5.845e-05     0.01399  
+accel/mem_im/RC_CG_HIER_INST256
+                               5.709e-05   7.536e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_im/RC_CG_HIER_INST257
+                               5.742e-05   8.964e-07   7.186e-07   5.904e-05     0.01413  
+accel/mem_im/RC_CG_HIER_INST258
+                               5.743e-05    8.56e-07   7.186e-07   5.901e-05     0.01413  
+accel/mem_im/RC_CG_HIER_INST259
+                               5.742e-05   6.187e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_im/RC_CG_HIER_INST260
+                               7.264e-05   9.947e-07   8.475e-07   7.448e-05     0.01783  
+accel/mem_im/RC_CG_HIER_INST261
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST262
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST263
+                               5.636e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST264
+                               7.173e-05           0   8.473e-07   7.258e-05     0.01737  
+accel/mem_im/RC_CG_HIER_INST265
+                               5.636e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST266
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST267
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST268
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST269
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST270
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST271
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST272
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_im/RC_CG_HIER_INST273
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST274
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST275
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_im/RC_CG_HIER_INST276
+                               7.166e-05           0   8.473e-07    7.25e-05     0.01736  
+accel/mem_im/RC_CG_HIER_INST277
+                               5.642e-05           0   7.186e-07   5.714e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST278
+                               5.642e-05           0   7.186e-07   5.714e-05     0.01368  
+accel/mem_im/RC_CG_HIER_INST279
+                               5.642e-05           0   7.186e-07   5.714e-05     0.01368  
+accel/mem_re/RC_CG_HIER_INST280
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST281
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST282
+                               5.623e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST283
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST284
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST285
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST286
+                               5.623e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST287
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST288
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST289
+                               7.161e-05           0   8.473e-07   7.246e-05     0.01735  
+accel/mem_re/RC_CG_HIER_INST290
+                               5.623e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST291
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST292
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST293
+                               7.161e-05           0   8.473e-07   7.246e-05     0.01735  
+accel/mem_re/RC_CG_HIER_INST294
+                                7.16e-05           0   8.473e-07   7.245e-05     0.01734  
+accel/mem_re/RC_CG_HIER_INST295
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST296
+                               7.161e-05           0   8.473e-07   7.246e-05     0.01735  
+accel/mem_re/RC_CG_HIER_INST297
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST298
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST299
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST300
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST301
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST302
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST303
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST304
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST305
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST306
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST307
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST308
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST309
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST310
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST311
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST312
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST313
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST314
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST315
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST316
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST317
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST318
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST319
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST320
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST321
+                               5.652e-05           0   7.186e-07   5.724e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST322
+                               5.653e-05           0   7.186e-07   5.724e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST323
+                               5.653e-05           0   7.186e-07   5.725e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST324
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST325
+                               5.672e-05           0   7.186e-07   5.744e-05     0.01375  
+accel/mem_re/RC_CG_HIER_INST326
+                               5.671e-05           0   7.186e-07   5.743e-05     0.01375  
+accel/mem_re/RC_CG_HIER_INST327
+                               5.672e-05           0   7.186e-07   5.744e-05     0.01375  
+accel/mem_re/RC_CG_HIER_INST328
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST329
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST330
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST331
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST332
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST333
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST334
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST335
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST336
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST337
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST338
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST339
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST340
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST341
+                               7.204e-05           0   8.473e-07   7.289e-05     0.01745  
+accel/mem_re/RC_CG_HIER_INST342
+                               5.665e-05           0   7.186e-07   5.737e-05     0.01373  
+accel/mem_re/RC_CG_HIER_INST343
+                               5.665e-05           0   7.186e-07   5.737e-05     0.01373  
+accel/mem_re/RC_CG_HIER_INST344
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST345
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST346
+                               5.622e-05           0   7.186e-07   5.694e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST347
+                               5.623e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST348
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST349
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST350
+                               5.622e-05           0   7.186e-07   5.694e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST351
+                               5.637e-05           0   7.186e-07   5.708e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST352
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST353
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST354
+                               5.628e-05           0   7.186e-07     5.7e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST355
+                               5.624e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST356
+                               7.172e-05           0   8.473e-07   7.256e-05     0.01737  
+accel/mem_re/RC_CG_HIER_INST357
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST358
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST359
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST360
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST361
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST362
+                               5.629e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST363
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST364
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST365
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST366
+                               5.631e-05           0   7.186e-07   5.703e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST367
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST368
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST369
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST370
+                               5.633e-05           0   7.186e-07   5.705e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST371
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST372
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST373
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST374
+                               5.632e-05           0   7.186e-07   5.704e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST375
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST376
+                               5.624e-05           0   7.186e-07   5.696e-05     0.01364  
+accel/mem_re/RC_CG_HIER_INST377
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST378
+                               5.635e-05           0   7.186e-07   5.706e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST379
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST380
+                               5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/mem_re/RC_CG_HIER_INST381
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST382
+                                7.17e-05           0   8.473e-07   7.255e-05     0.01737  
+accel/mem_re/RC_CG_HIER_INST383
+                               5.635e-05           0   7.186e-07   5.707e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST384
+                               7.153e-05           0   8.473e-07   7.238e-05     0.01733  
+accel/mem_re/RC_CG_HIER_INST385
+                               5.649e-05           0   7.186e-07   5.721e-05     0.01369  
+accel/mem_re/RC_CG_HIER_INST386
+                               5.648e-05           0   7.186e-07    5.72e-05     0.01369  
+accel/mem_re/RC_CG_HIER_INST387
+                               5.649e-05           0   7.186e-07   5.721e-05     0.01369  
+accel/mem_re/RC_CG_HIER_INST388
+                               5.617e-05           0   7.186e-07   5.689e-05     0.01362  
+accel/mem_re/RC_CG_HIER_INST389
+                               5.708e-05   7.398e-07   7.186e-07   5.854e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST390
+                               5.707e-05   9.149e-07   7.186e-07   5.871e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST391
+                               5.708e-05   6.811e-07   7.186e-07   5.848e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST392
+                               5.691e-05   7.679e-07   7.186e-07    5.84e-05     0.01398  
+accel/mem_re/RC_CG_HIER_INST393
+                               5.698e-05   7.225e-07   7.186e-07   5.842e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST394
+                               5.715e-05   6.853e-07   7.186e-07   5.855e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST395
+                               5.715e-05   9.052e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST396
+                               5.696e-05   9.603e-07   7.186e-07   5.864e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST397
+                               5.691e-05    6.78e-07   7.186e-07   5.831e-05     0.01396  
+accel/mem_re/RC_CG_HIER_INST398
+                               5.707e-05   6.347e-07   7.186e-07   5.843e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST399
+                               5.708e-05   9.287e-07   7.186e-07   5.873e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST400
+                                5.69e-05   8.811e-07   7.186e-07    5.85e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST401
+                               5.705e-05   6.421e-07   7.186e-07   5.841e-05     0.01398  
+accel/mem_re/RC_CG_HIER_INST402
+                               5.721e-05   7.153e-07   7.186e-07   5.865e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST403
+                               5.722e-05   8.438e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST404
+                               5.689e-05   9.641e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST405
+                               5.718e-05   6.864e-07   7.186e-07   5.859e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST406
+                               5.734e-05   8.206e-07   7.186e-07   5.888e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST407
+                               5.734e-05    7.73e-07   7.186e-07   5.884e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST408
+                               5.689e-05   8.936e-07   7.186e-07   5.851e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST409
+                               5.712e-05   9.273e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST410
+                               5.713e-05    7.85e-07   7.186e-07   5.864e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST411
+                               5.714e-05   7.296e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST412
+                               5.705e-05   8.094e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST413
+                               5.698e-05   9.271e-07   7.186e-07   5.862e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST414
+                               5.699e-05   8.169e-07   7.186e-07   5.853e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST415
+                               5.699e-05    7.76e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST416
+                               5.698e-05   7.812e-07   7.186e-07   5.848e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST417
+                               5.738e-05   7.275e-07   7.186e-07   5.883e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST418
+                                5.74e-05   7.941e-07   7.186e-07   5.891e-05      0.0141  
+accel/mem_re/RC_CG_HIER_INST419
+                                5.74e-05   7.465e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST420
+                               5.698e-05   7.565e-07   7.186e-07   5.845e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST421
+                               5.737e-05   7.008e-07   7.186e-07   5.879e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST422
+                               5.739e-05   7.468e-07   7.186e-07   5.885e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST423
+                               5.739e-05    6.35e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST424
+                               5.698e-05    7.61e-07   7.186e-07   5.846e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST425
+                               5.712e-05    6.55e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST426
+                               5.713e-05    6.98e-07   7.186e-07   5.855e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST427
+                               5.713e-05   8.045e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST428
+                               5.705e-05   7.186e-07   7.186e-07   5.848e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST429
+                               5.711e-05   7.816e-07   7.186e-07   5.861e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST430
+                               5.712e-05   6.436e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST431
+                               5.712e-05     7.6e-07   7.186e-07    5.86e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST432
+                               5.698e-05   6.646e-07   7.186e-07   5.836e-05     0.01397  
+accel/mem_re/RC_CG_HIER_INST433
+                               5.725e-05   8.023e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST434
+                               5.726e-05   6.331e-07   7.186e-07   5.862e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST435
+                               5.727e-05    7.57e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST436
+                               5.698e-05   8.618e-07   7.186e-07   5.856e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST437
+                               5.718e-05    6.75e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST438
+                               5.719e-05   6.741e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST439
+                               5.719e-05   7.785e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST440
+                               5.698e-05   8.965e-07   7.186e-07   5.859e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST441
+                                5.72e-05   9.405e-07   7.186e-07   5.886e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST442
+                                5.72e-05   9.315e-07   7.186e-07   5.885e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST443
+                                5.72e-05   7.032e-07   7.186e-07   5.862e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST444
+                               5.704e-05   9.251e-07   7.186e-07   5.868e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST445
+                               5.699e-05   9.771e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST446
+                               5.699e-05   9.349e-07   7.186e-07   5.865e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST447
+                               5.699e-05   7.918e-07   7.186e-07    5.85e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST448
+                               5.697e-05   7.972e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST449
+                               5.727e-05   8.372e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST450
+                                5.74e-05   7.512e-07   7.186e-07   5.887e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST451
+                               5.726e-05   7.759e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST452
+                               5.698e-05   7.901e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST453
+                               5.706e-05    8.76e-07   7.186e-07   5.865e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST454
+                               5.719e-05   7.527e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST455
+                               5.706e-05   7.152e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST456
+                               5.697e-05    8.77e-07   7.186e-07   5.857e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST457
+                               5.723e-05   9.607e-07   7.186e-07   5.891e-05      0.0141  
+accel/mem_re/RC_CG_HIER_INST458
+                               5.726e-05   7.411e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST459
+                               5.713e-05   9.659e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST460
+                               5.717e-05   8.805e-07   7.186e-07   5.876e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST461
+                               7.277e-05   1.119e-06   8.475e-07   7.474e-05     0.01789  
+accel/mem_re/RC_CG_HIER_INST462
+                               5.725e-05   8.168e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST463
+                               5.712e-05   8.779e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST464
+                                5.71e-05   8.035e-07   7.186e-07   5.862e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST465
+                                5.73e-05   9.102e-07   7.186e-07   5.893e-05     0.01411  
+accel/mem_re/RC_CG_HIER_INST466
+                               5.733e-05   8.373e-07   7.186e-07   5.888e-05      0.0141  
+accel/mem_re/RC_CG_HIER_INST467
+                               5.719e-05   8.937e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST468
+                                5.71e-05    7.89e-07   7.186e-07    5.86e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST469
+                               5.716e-05   8.733e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST470
+                               5.718e-05   8.027e-07   7.186e-07   5.871e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST471
+                               5.706e-05   9.129e-07   7.186e-07   5.869e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST472
+                               5.716e-05   7.961e-07   7.186e-07   5.868e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST473
+                               5.732e-05   7.129e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST474
+                               5.732e-05   8.698e-07   7.186e-07   5.891e-05      0.0141  
+accel/mem_re/RC_CG_HIER_INST475
+                               5.732e-05   6.878e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST476
+                               5.696e-05   9.353e-07   7.186e-07   5.862e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST477
+                               5.711e-05   7.516e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST478
+                               5.712e-05   9.169e-07   7.186e-07   5.875e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST479
+                               5.712e-05   6.884e-07   7.186e-07   5.852e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST480
+                                5.69e-05   8.611e-07   7.186e-07   5.848e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST481
+                               5.739e-05   8.129e-07   7.186e-07   5.892e-05     0.01411  
+accel/mem_re/RC_CG_HIER_INST482
+                               5.739e-05   8.398e-07   7.186e-07   5.895e-05     0.01411  
+accel/mem_re/RC_CG_HIER_INST483
+                               5.739e-05   6.749e-07   7.186e-07   5.878e-05     0.01407  
+accel/mem_re/RC_CG_HIER_INST484
+                                5.69e-05   8.298e-07   7.186e-07   5.844e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST485
+                               5.758e-05   8.076e-07   7.186e-07    5.91e-05     0.01415  
+accel/mem_re/RC_CG_HIER_INST486
+                               5.758e-05   7.204e-07   7.186e-07   5.902e-05     0.01413  
+accel/mem_re/RC_CG_HIER_INST487
+                               5.758e-05   7.283e-07   7.186e-07   5.903e-05     0.01413  
+accel/mem_re/RC_CG_HIER_INST488
+                                5.69e-05   8.916e-07   7.186e-07   5.851e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST489
+                               5.732e-05   7.947e-07   7.186e-07   5.884e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST490
+                               5.732e-05   7.752e-07   7.186e-07   5.882e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST491
+                               5.733e-05   7.814e-07   7.186e-07   5.883e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST492
+                               5.697e-05   8.028e-07   7.186e-07   5.849e-05       0.014  
+accel/mem_re/RC_CG_HIER_INST493
+                                5.69e-05   8.957e-07   7.186e-07   5.851e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST494
+                               5.712e-05   8.607e-07   7.186e-07    5.87e-05     0.01405  
+accel/mem_re/RC_CG_HIER_INST495
+                               5.712e-05   6.884e-07   7.186e-07   5.852e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST496
+                                5.69e-05   8.121e-07   7.186e-07   5.843e-05     0.01399  
+accel/mem_re/RC_CG_HIER_INST497
+                               5.731e-05   6.932e-07   7.186e-07   5.872e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST498
+                               5.753e-05   7.602e-07   7.186e-07     5.9e-05     0.01412  
+accel/mem_re/RC_CG_HIER_INST499
+                               5.753e-05   7.221e-07   7.186e-07   5.897e-05     0.01412  
+accel/mem_re/RC_CG_HIER_INST500
+                                5.71e-05   9.898e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST501
+                               5.764e-05   6.538e-07   7.186e-07   5.901e-05     0.01413  
+accel/mem_re/RC_CG_HIER_INST502
+                               5.765e-05   6.923e-07   7.186e-07   5.906e-05     0.01414  
+accel/mem_re/RC_CG_HIER_INST503
+                               5.765e-05   7.903e-07   7.186e-07   5.916e-05     0.01416  
+accel/mem_re/RC_CG_HIER_INST504
+                               5.689e-05   9.076e-07   7.186e-07   5.852e-05     0.01401  
+accel/mem_re/RC_CG_HIER_INST505
+                               5.717e-05   7.661e-07   7.186e-07   5.866e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST506
+                               5.738e-05   7.345e-07   7.186e-07   5.884e-05     0.01409  
+accel/mem_re/RC_CG_HIER_INST507
+                               5.738e-05   8.766e-07   7.186e-07   5.897e-05     0.01412  
+accel/mem_re/RC_CG_HIER_INST508
+                               5.723e-05   8.014e-07   7.186e-07   5.875e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST509
+                               5.689e-05   7.301e-07   7.186e-07   5.834e-05     0.01397  
+accel/mem_re/RC_CG_HIER_INST510
+                               5.711e-05   7.485e-07   7.186e-07   5.858e-05     0.01402  
+accel/mem_re/RC_CG_HIER_INST511
+                                5.71e-05   8.932e-07   7.186e-07   5.871e-05     0.01406  
+accel/mem_re/RC_CG_HIER_INST512
+                               5.716e-05   7.113e-07   7.186e-07   5.859e-05     0.01403  
+accel/mem_re/RC_CG_HIER_INST513
+                               5.745e-05   8.225e-07   7.186e-07   5.899e-05     0.01412  
+accel/mem_re/RC_CG_HIER_INST514
+                               5.745e-05   6.442e-07   7.186e-07   5.881e-05     0.01408  
+accel/mem_re/RC_CG_HIER_INST515
+                               5.744e-05   7.354e-07   7.186e-07    5.89e-05      0.0141  
+accel/mem_re/RC_CG_HIER_INST516
+                               5.717e-05   7.628e-07   7.186e-07   5.865e-05     0.01404  
+accel/mem_re/RC_CG_HIER_INST517
+                                5.63e-05           0   7.186e-07   5.702e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST518
+                               5.652e-05           0   7.186e-07   5.724e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST519
+                               5.651e-05           0   7.186e-07   5.722e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST520
+                               5.643e-05           0   7.186e-07   5.715e-05     0.01368  
+accel/mem_re/RC_CG_HIER_INST521
+                               5.616e-05           0   7.186e-07   5.688e-05     0.01362  
+accel/mem_re/RC_CG_HIER_INST522
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST523
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST524
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST525
+                               5.616e-05           0   7.186e-07   5.688e-05     0.01362  
+accel/mem_re/RC_CG_HIER_INST526
+                               5.639e-05           0   7.186e-07   5.711e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST527
+                               5.638e-05           0   7.186e-07    5.71e-05     0.01367  
+accel/mem_re/RC_CG_HIER_INST528
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST529
+                               5.623e-05           0   7.186e-07   5.695e-05     0.01363  
+accel/mem_re/RC_CG_HIER_INST530
+                               5.646e-05           0   7.186e-07   5.718e-05     0.01369  
+accel/mem_re/RC_CG_HIER_INST531
+                               5.645e-05           0   7.186e-07   5.717e-05     0.01369  
+accel/mem_re/RC_CG_HIER_INST532
+                               5.636e-05           0   7.186e-07   5.708e-05     0.01366  
+accel/mem_re/RC_CG_HIER_INST533
+                                5.63e-05           0   7.186e-07   5.701e-05     0.01365  
+accel/mem_re/RC_CG_HIER_INST534
+                               5.652e-05           0   7.186e-07   5.724e-05      0.0137  
+accel/mem_re/RC_CG_HIER_INST535
+                               5.651e-05           0   7.186e-07   5.723e-05      0.0137  
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power: soc/cpu/CTS_ccl_a_buf_00014 (CLKBUFX20):           0.0019 
+*                Highest Leakage Power: accel/fft/RC_CG_HIER_INST20/RC_CGIC_INST (TLATNTSCAX20):        2.963e-06 
+*          Total Cap:      1.38962e-10 F
+*          Total instances in design: 47608
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

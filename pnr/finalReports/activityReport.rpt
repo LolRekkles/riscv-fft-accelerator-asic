@@ -1,0 +1,45 @@
+             0V	    VSS
+          1.32V	    VDD
+clk(10MHz) CK: assigning clock clk to net clk
+flash_clk(5MHz) CK: assigning clock flash_clk to net flash_clk
+Parsing VCD file ../sim_phys/vcd/et4351.phys.hold.vcd
+
+Starting Reading VCD variables
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT)
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 10%
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 20%
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 30%
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 40%
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 50%
+2026-Apr-10 17:53:52 (2026-Apr-10 15:53:52 GMT): 60%
+2026-Apr-10 17:53:53 (2026-Apr-10 15:53:53 GMT): 70%
+2026-Apr-10 17:53:53 (2026-Apr-10 15:53:53 GMT): 80%
+2026-Apr-10 17:53:53 (2026-Apr-10 15:53:53 GMT): 90%
+
+Finished Reading VCD variables
+2026-Apr-10 17:53:53 (2026-Apr-10 15:53:53 GMT)
+** WARN:  (VOLTUS_POWR-1784): The SDC clock frequency 5MHz is being overwritten with the VCD clock frequency 5.9279MHz for the clock 'flash_clk' associated with the net
+'flash_clk' from the VCD file. If the SDC clock frequency is required for static power calculation, use the command
+'set_switching_activity -clock <clock name> -scale_factor <num>' to scale frequency of this clock.
+
+** WARN:  (VOLTUS_POWR-1784): The SDC clock frequency 10MHz is being overwritten with the VCD clock frequency 11.9048MHz for the clock 'clk' associated with the net
+'clk' from the VCD file. If the SDC clock frequency is required for static power calculation, use the command
+'set_switching_activity -clock <clock name> -scale_factor <num>' to scale frequency of this clock.
+
+   With this vcd command,  73965 value changes and 2.0582e-05 second
+simulation time were counted for power consumption calculation.
+
+  Filename (activity)                    :
+../sim_phys/vcd/et4351.phys.hold.vcd
+  Names in file that matched to design   : 212812/302309
+  Annotation coverage for this file
+   (Unique nets matched/Total nets)       : 50546/50546 = 100%
+
+  89497 nets were found in the VCD file(s) but were not in
+  the design.  These nets are listed in the file
+voltus_power_missing_netnames.rpt.
+
+  Total annotation coverage for all files of type VCD: 50546/50546 = 100%
+  Percent of VCD annotated nets with zero toggles: 46656/50546 = 92.304%
+
+'read_activity_file' finished successfully.
